@@ -1,9 +1,9 @@
 {
     "id": "tpa",
     "pack": {
-      "pack_format": 101,
-      "min_format": [101, 1],
-      "max_format": [107, 1],
+      "pack_format": 121,
+      "min_format": 121,
+      "max_format": 121,
       "description": [
         {
           "text": "Teletransportation Accept - ",
